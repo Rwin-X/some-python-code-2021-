@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "finance-toolkit"
+version = "1.0.0"
+description = "Minimal bilingual (English / Persian) desktop calculator for project finance"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["PyQt6>=6.6"]
+keywords = ["finance", "npv", "irr", "payback", "pyqt6", "persian"]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-qt"]
+
+[project.gui-scripts]
+fintool = "fintool.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
