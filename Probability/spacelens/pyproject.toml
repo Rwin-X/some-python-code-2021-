@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spacelens"
+version = "0.1.0"
+description = "Disk space analyzer with a treemap, duplicate finder and CSV export"
+readme = "README.md"
+license = { text = "GPL-3.0-only" }
+requires-python = ">=3.10"
+dependencies = ["PyQt6>=6.6"]
+
+[project.gui-scripts]
+spacelens = "spacelens.ui.main_window:main"
+
+[tool.setuptools.packages.find]
+include = ["spacelens*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
